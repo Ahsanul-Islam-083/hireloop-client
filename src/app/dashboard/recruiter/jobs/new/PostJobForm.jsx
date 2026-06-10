@@ -144,10 +144,15 @@ export default function PostJobForm({company}) {
                                 {errors.jobCategory && <span className="text-xs text-danger mt-1">{errors.jobCategory}</span>}
                                 <Select.Popover className={popoverClasses}>
                                     <ListBox className="outline-none">
-                                        <ListBox.Item id="technology" className={listItemClasses} textValue="Technology">Technology</ListBox.Item>
-                                        <ListBox.Item id="design" className={listItemClasses} textValue="Design">Design</ListBox.Item>
-                                        <ListBox.Item id="marketing" className={listItemClasses} textValue="Marketing">Marketing</ListBox.Item>
-                                        <ListBox.Item id="sales" className={listItemClasses} textValue="Sales">Sales</ListBox.Item>
+                                        <ListBox.Item id="Engineering" className={listItemClasses} textValue="Engineering">Engineering</ListBox.Item>
+                                        <ListBox.Item id="Design" className={listItemClasses} textValue="Design">Design</ListBox.Item>
+                                        <ListBox.Item id="AI" className={listItemClasses} textValue="AI">AI</ListBox.Item>
+                                        <ListBox.Item id="Management" className={listItemClasses} textValue="Management">Management</ListBox.Item>
+                                        <ListBox.Item id="Data" className={listItemClasses} textValue="Data">Data</ListBox.Item>
+                                        <ListBox.Item id="Cloud" className={listItemClasses} textValue="Cloud">Cloud</ListBox.Item>
+                                        <ListBox.Item id="Marketing" className={listItemClasses} textValue="Marketing">Marketing</ListBox.Item>
+                                        <ListBox.Item id="Operations" className={listItemClasses} textValue="Operations">Operations</ListBox.Item>
+                                        <ListBox.Item id="Security" className={listItemClasses} textValue="Security">Security</ListBox.Item>
                                     </ListBox>
                                 </Select.Popover>
                             </Select>
